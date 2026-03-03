@@ -6,7 +6,7 @@ I am <b>Gourav Rajwar</b>
 🔭 I’m currently working on web designing and development<br>
 👯 I am open to collaboration having fun and exchanging experinces.<br>
 🤝 I’m looking for enthusistic people who enjoy and work as a team.<br>
-🌱 I’m currently learning more about devloping and designing and sometimes stuck on rabbit holes.<br>
+🌱 I’m currently learning more about developing and designing and sometimes stuck on rabbit holes.<br>
 💬 I am open to reply comments, reviews and offers.<br>
 
 
